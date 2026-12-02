@@ -66,7 +66,7 @@ exp1_boolean_min.vcd	VCD waveform dump generated during simulation
     
 ## Truth Table
  
-<img width="795" height="311" alt="image" src="https://github.com/user-attachments/assets/dd4ba5b9-016b-4ae5-a693-f309c60c4c0e" />
+<img width="1920" height="1080" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/af3ce9f7-8f07-484a-a948-657eb415cbd7" />
 
 ## Simulation Procedure
 STEP 1 – Open Terminal
